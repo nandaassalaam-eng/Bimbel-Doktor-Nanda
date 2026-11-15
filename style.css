@@ -145,8 +145,8 @@ section {
 
 .gallery-list img {
     width: 100%;
-    height: 200px;
-    object-fit: cover;
+    height: 300px;
+    object-fit: contain;
     border-radius: 10px;
 }
 
